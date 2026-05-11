@@ -1,0 +1,16 @@
+{
+  "name": "bhondu-discord-bot",
+  "version": "1.0.0",
+  "description": "A Discord moderation bot using Components v2",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["discord", "bot", "moderation", "components-v2"],
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.7"
+  }
+}
